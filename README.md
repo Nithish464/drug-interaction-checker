@@ -20,7 +20,7 @@ for visualizing drug interaction networks.
 > ⚠️ NOT a clinical decision-support tool. For educational/portfolio purposes only.
 > Always consult a pharmacist or physician for real drug interaction guidance.
 
-## Setup
+## Setup ;;
 
 ```bash
 # 1. Create virtual environment (recommended)
