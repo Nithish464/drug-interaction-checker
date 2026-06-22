@@ -1,0 +1,734 @@
+[
+  {
+    "id": "warfarin",
+    "name": "Warfarin",
+    "brand_names": [
+      "Coumadin",
+      "Jantoven"
+    ],
+    "drug_class": "Anticoagulant",
+    "description": "Vitamin K antagonist used to prevent and treat blood clots."
+  },
+  {
+    "id": "aspirin",
+    "name": "Aspirin",
+    "brand_names": [
+      "Bayer",
+      "Ecotrin"
+    ],
+    "drug_class": "Antiplatelet / NSAID",
+    "description": "Irreversibly inhibits platelet aggregation; used for cardioprotection and pain."
+  },
+  {
+    "id": "clopidogrel",
+    "name": "Clopidogrel",
+    "brand_names": [
+      "Plavix"
+    ],
+    "drug_class": "Antiplatelet",
+    "description": "P2Y12 inhibitor that prevents platelet aggregation."
+  },
+  {
+    "id": "apixaban",
+    "name": "Apixaban",
+    "brand_names": [
+      "Eliquis"
+    ],
+    "drug_class": "Anticoagulant (DOAC)",
+    "description": "Direct factor Xa inhibitor used to prevent stroke and clots."
+  },
+  {
+    "id": "rivaroxaban",
+    "name": "Rivaroxaban",
+    "brand_names": [
+      "Xarelto"
+    ],
+    "drug_class": "Anticoagulant (DOAC)",
+    "description": "Direct factor Xa inhibitor anticoagulant."
+  },
+  {
+    "id": "heparin",
+    "name": "Heparin",
+    "brand_names": [
+      "Hep-Lock"
+    ],
+    "drug_class": "Anticoagulant",
+    "description": "Injectable anticoagulant that potentiates antithrombin."
+  },
+  {
+    "id": "atorvastatin",
+    "name": "Atorvastatin",
+    "brand_names": [
+      "Lipitor"
+    ],
+    "drug_class": "Statin",
+    "description": "HMG-CoA reductase inhibitor used to lower LDL cholesterol."
+  },
+  {
+    "id": "simvastatin",
+    "name": "Simvastatin",
+    "brand_names": [
+      "Zocor"
+    ],
+    "drug_class": "Statin",
+    "description": "HMG-CoA reductase inhibitor metabolized via CYP3A4."
+  },
+  {
+    "id": "rosuvastatin",
+    "name": "Rosuvastatin",
+    "brand_names": [
+      "Crestor"
+    ],
+    "drug_class": "Statin",
+    "description": "High-potency statin for cholesterol management."
+  },
+  {
+    "id": "pravastatin",
+    "name": "Pravastatin",
+    "brand_names": [
+      "Pravachol"
+    ],
+    "drug_class": "Statin",
+    "description": "Statin with minimal CYP450 metabolism."
+  },
+  {
+    "id": "ibuprofen",
+    "name": "Ibuprofen",
+    "brand_names": [
+      "Advil",
+      "Motrin"
+    ],
+    "drug_class": "NSAID",
+    "description": "Non-selective COX inhibitor used for pain and inflammation."
+  },
+  {
+    "id": "naproxen",
+    "name": "Naproxen",
+    "brand_names": [
+      "Aleve"
+    ],
+    "drug_class": "NSAID",
+    "description": "Long-acting non-selective COX inhibitor."
+  },
+  {
+    "id": "diclofenac",
+    "name": "Diclofenac",
+    "brand_names": [
+      "Voltaren"
+    ],
+    "drug_class": "NSAID",
+    "description": "COX inhibitor available topically and orally."
+  },
+  {
+    "id": "celecoxib",
+    "name": "Celecoxib",
+    "brand_names": [
+      "Celebrex"
+    ],
+    "drug_class": "NSAID (COX-2)",
+    "description": "Selective COX-2 inhibitor with lower GI risk."
+  },
+  {
+    "id": "acetaminophen",
+    "name": "Acetaminophen",
+    "brand_names": [
+      "Tylenol",
+      "Paracetamol"
+    ],
+    "drug_class": "Analgesic/Antipyretic",
+    "description": "Centrally acting pain reliever, not an NSAID."
+  },
+  {
+    "id": "lisinopril",
+    "name": "Lisinopril",
+    "brand_names": [
+      "Zestril",
+      "Prinivil"
+    ],
+    "drug_class": "ACE Inhibitor",
+    "description": "Blocks ACE to reduce blood pressure."
+  },
+  {
+    "id": "enalapril",
+    "name": "Enalapril",
+    "brand_names": [
+      "Vasotec"
+    ],
+    "drug_class": "ACE Inhibitor",
+    "description": "ACE inhibitor used for hypertension and heart failure."
+  },
+  {
+    "id": "losartan",
+    "name": "Losartan",
+    "brand_names": [
+      "Cozaar"
+    ],
+    "drug_class": "ARB",
+    "description": "Angiotensin II receptor blocker for hypertension."
+  },
+  {
+    "id": "valsartan",
+    "name": "Valsartan",
+    "brand_names": [
+      "Diovan"
+    ],
+    "drug_class": "ARB",
+    "description": "ARB used for hypertension and heart failure."
+  },
+  {
+    "id": "metoprolol",
+    "name": "Metoprolol",
+    "brand_names": [
+      "Lopressor",
+      "Toprol-XL"
+    ],
+    "drug_class": "Beta-blocker",
+    "description": "Cardioselective beta-1 blocker."
+  },
+  {
+    "id": "atenolol",
+    "name": "Atenolol",
+    "brand_names": [
+      "Tenormin"
+    ],
+    "drug_class": "Beta-blocker",
+    "description": "Cardioselective beta-blocker."
+  },
+  {
+    "id": "propranolol",
+    "name": "Propranolol",
+    "brand_names": [
+      "Inderal"
+    ],
+    "drug_class": "Beta-blocker",
+    "description": "Non-selective beta-blocker."
+  },
+  {
+    "id": "carvedilol",
+    "name": "Carvedilol",
+    "brand_names": [
+      "Coreg"
+    ],
+    "drug_class": "Beta-blocker",
+    "description": "Combined alpha/beta-blocker for heart failure."
+  },
+  {
+    "id": "diltiazem",
+    "name": "Diltiazem",
+    "brand_names": [
+      "Cardizem"
+    ],
+    "drug_class": "Calcium Channel Blocker",
+    "description": "Non-dihydropyridine CCB that slows AV conduction."
+  },
+  {
+    "id": "verapamil",
+    "name": "Verapamil",
+    "brand_names": [
+      "Calan"
+    ],
+    "drug_class": "Calcium Channel Blocker",
+    "description": "Non-dihydropyridine CCB used for arrhythmia and hypertension."
+  },
+  {
+    "id": "furosemide",
+    "name": "Furosemide",
+    "brand_names": [
+      "Lasix"
+    ],
+    "drug_class": "Loop Diuretic",
+    "description": "Potent diuretic acting on the loop of Henle."
+  },
+  {
+    "id": "hydrochlorothiazide",
+    "name": "Hydrochlorothiazide",
+    "brand_names": [
+      "Microzide",
+      "HCTZ"
+    ],
+    "drug_class": "Thiazide Diuretic",
+    "description": "Diuretic used for hypertension."
+  },
+  {
+    "id": "spironolactone",
+    "name": "Spironolactone",
+    "brand_names": [
+      "Aldactone"
+    ],
+    "drug_class": "Potassium-Sparing Diuretic",
+    "description": "Aldosterone antagonist that conserves potassium."
+  },
+  {
+    "id": "fluoxetine",
+    "name": "Fluoxetine",
+    "brand_names": [
+      "Prozac"
+    ],
+    "drug_class": "SSRI",
+    "description": "Selective serotonin reuptake inhibitor antidepressant."
+  },
+  {
+    "id": "sertraline",
+    "name": "Sertraline",
+    "brand_names": [
+      "Zoloft"
+    ],
+    "drug_class": "SSRI",
+    "description": "SSRI used for depression and anxiety disorders."
+  },
+  {
+    "id": "citalopram",
+    "name": "Citalopram",
+    "brand_names": [
+      "Celexa"
+    ],
+    "drug_class": "SSRI",
+    "description": "SSRI with dose-dependent QT prolongation risk."
+  },
+  {
+    "id": "escitalopram",
+    "name": "Escitalopram",
+    "brand_names": [
+      "Lexapro"
+    ],
+    "drug_class": "SSRI",
+    "description": "Active enantiomer of citalopram."
+  },
+  {
+    "id": "amitriptyline",
+    "name": "Amitriptyline",
+    "brand_names": [
+      "Elavil"
+    ],
+    "drug_class": "Tricyclic Antidepressant",
+    "description": "TCA used for depression and neuropathic pain."
+  },
+  {
+    "id": "phenelzine",
+    "name": "Phenelzine",
+    "brand_names": [
+      "Nardil"
+    ],
+    "drug_class": "MAOI",
+    "description": "Monoamine oxidase inhibitor antidepressant."
+  },
+  {
+    "id": "tranylcypromine",
+    "name": "Tranylcypromine",
+    "brand_names": [
+      "Parnate"
+    ],
+    "drug_class": "MAOI",
+    "description": "MAOI antidepressant with significant interaction risk."
+  },
+  {
+    "id": "diazepam",
+    "name": "Diazepam",
+    "brand_names": [
+      "Valium"
+    ],
+    "drug_class": "Benzodiazepine",
+    "description": "Long-acting benzodiazepine for anxiety and seizures."
+  },
+  {
+    "id": "alprazolam",
+    "name": "Alprazolam",
+    "brand_names": [
+      "Xanax"
+    ],
+    "drug_class": "Benzodiazepine",
+    "description": "Short-acting benzodiazepine for anxiety/panic disorder."
+  },
+  {
+    "id": "lorazepam",
+    "name": "Lorazepam",
+    "brand_names": [
+      "Ativan"
+    ],
+    "drug_class": "Benzodiazepine",
+    "description": "Intermediate-acting benzodiazepine."
+  },
+  {
+    "id": "clonazepam",
+    "name": "Clonazepam",
+    "brand_names": [
+      "Klonopin"
+    ],
+    "drug_class": "Benzodiazepine",
+    "description": "Long-acting benzodiazepine for seizures and panic disorder."
+  },
+  {
+    "id": "tramadol",
+    "name": "Tramadol",
+    "brand_names": [
+      "Ultram"
+    ],
+    "drug_class": "Opioid",
+    "description": "Weak opioid agonist with serotonergic/noradrenergic activity."
+  },
+  {
+    "id": "morphine",
+    "name": "Morphine",
+    "brand_names": [
+      "MS Contin"
+    ],
+    "drug_class": "Opioid",
+    "description": "Strong opioid analgesic, reference standard."
+  },
+  {
+    "id": "oxycodone",
+    "name": "Oxycodone",
+    "brand_names": [
+      "OxyContin",
+      "Roxicodone"
+    ],
+    "drug_class": "Opioid",
+    "description": "Semi-synthetic opioid analgesic."
+  },
+  {
+    "id": "codeine",
+    "name": "Codeine",
+    "brand_names": [
+      "Codeine Sulfate"
+    ],
+    "drug_class": "Opioid",
+    "description": "Mild opioid, prodrug metabolized to morphine."
+  },
+  {
+    "id": "fentanyl",
+    "name": "Fentanyl",
+    "brand_names": [
+      "Duragesic"
+    ],
+    "drug_class": "Opioid",
+    "description": "Potent synthetic opioid analgesic."
+  },
+  {
+    "id": "amoxicillin",
+    "name": "Amoxicillin",
+    "brand_names": [
+      "Amoxil"
+    ],
+    "drug_class": "Penicillin Antibiotic",
+    "description": "Beta-lactam antibiotic for bacterial infections."
+  },
+  {
+    "id": "ciprofloxacin",
+    "name": "Ciprofloxacin",
+    "brand_names": [
+      "Cipro"
+    ],
+    "drug_class": "Fluoroquinolone Antibiotic",
+    "description": "Broad-spectrum antibiotic, inhibits CYP1A2."
+  },
+  {
+    "id": "azithromycin",
+    "name": "Azithromycin",
+    "brand_names": [
+      "Zithromax",
+      "Z-Pack"
+    ],
+    "drug_class": "Macrolide Antibiotic",
+    "description": "Macrolide antibiotic with mild CYP interaction profile."
+  },
+  {
+    "id": "clarithromycin",
+    "name": "Clarithromycin",
+    "brand_names": [
+      "Biaxin"
+    ],
+    "drug_class": "Macrolide Antibiotic",
+    "description": "Strong CYP3A4 inhibitor macrolide antibiotic."
+  },
+  {
+    "id": "metronidazole",
+    "name": "Metronidazole",
+    "brand_names": [
+      "Flagyl"
+    ],
+    "drug_class": "Antibiotic",
+    "description": "Anti-anaerobic/antiprotozoal agent, CYP2C9 inhibitor."
+  },
+  {
+    "id": "doxycycline",
+    "name": "Doxycycline",
+    "brand_names": [
+      "Vibramycin"
+    ],
+    "drug_class": "Tetracycline Antibiotic",
+    "description": "Broad-spectrum tetracycline antibiotic."
+  },
+  {
+    "id": "fluconazole",
+    "name": "Fluconazole",
+    "brand_names": [
+      "Diflucan"
+    ],
+    "drug_class": "Antifungal",
+    "description": "Azole antifungal, potent CYP2C9/CYP3A4 inhibitor."
+  },
+  {
+    "id": "itraconazole",
+    "name": "Itraconazole",
+    "brand_names": [
+      "Sporanox"
+    ],
+    "drug_class": "Antifungal",
+    "description": "Azole antifungal, strong CYP3A4 inhibitor."
+  },
+  {
+    "id": "metformin",
+    "name": "Metformin",
+    "brand_names": [
+      "Glucophage"
+    ],
+    "drug_class": "Biguanide (Antidiabetic)",
+    "description": "First-line oral agent for type 2 diabetes."
+  },
+  {
+    "id": "glipizide",
+    "name": "Glipizide",
+    "brand_names": [
+      "Glucotrol"
+    ],
+    "drug_class": "Sulfonylurea (Antidiabetic)",
+    "description": "Stimulates pancreatic insulin release."
+  },
+  {
+    "id": "insulin",
+    "name": "Insulin",
+    "brand_names": [
+      "Humulin",
+      "Novolin"
+    ],
+    "drug_class": "Insulin",
+    "description": "Hormone used to manage blood glucose."
+  },
+  {
+    "id": "sitagliptin",
+    "name": "Sitagliptin",
+    "brand_names": [
+      "Januvia"
+    ],
+    "drug_class": "DPP-4 Inhibitor",
+    "description": "Incretin-based antidiabetic agent."
+  },
+  {
+    "id": "omeprazole",
+    "name": "Omeprazole",
+    "brand_names": [
+      "Prilosec"
+    ],
+    "drug_class": "Proton Pump Inhibitor",
+    "description": "PPI that reduces gastric acid; inhibits CYP2C19."
+  },
+  {
+    "id": "pantoprazole",
+    "name": "Pantoprazole",
+    "brand_names": [
+      "Protonix"
+    ],
+    "drug_class": "Proton Pump Inhibitor",
+    "description": "PPI with comparatively lower CYP2C19 inhibition."
+  },
+  {
+    "id": "famotidine",
+    "name": "Famotidine",
+    "brand_names": [
+      "Pepcid"
+    ],
+    "drug_class": "H2 Blocker",
+    "description": "Histamine H2-receptor antagonist for acid suppression."
+  },
+  {
+    "id": "phenytoin",
+    "name": "Phenytoin",
+    "brand_names": [
+      "Dilantin"
+    ],
+    "drug_class": "Antiepileptic",
+    "description": "Sodium-channel blocking anticonvulsant, strong CYP inducer."
+  },
+  {
+    "id": "carbamazepine",
+    "name": "Carbamazepine",
+    "brand_names": [
+      "Tegretol"
+    ],
+    "drug_class": "Antiepileptic",
+    "description": "Anticonvulsant and mood stabilizer, strong CYP3A4 inducer."
+  },
+  {
+    "id": "valproate",
+    "name": "Valproate",
+    "brand_names": [
+      "Depakote"
+    ],
+    "drug_class": "Antiepileptic",
+    "description": "Broad-spectrum anticonvulsant and mood stabilizer."
+  },
+  {
+    "id": "levetiracetam",
+    "name": "Levetiracetam",
+    "brand_names": [
+      "Keppra"
+    ],
+    "drug_class": "Antiepileptic",
+    "description": "Anticonvulsant with minimal hepatic metabolism."
+  },
+  {
+    "id": "risperidone",
+    "name": "Risperidone",
+    "brand_names": [
+      "Risperdal"
+    ],
+    "drug_class": "Antipsychotic",
+    "description": "Atypical antipsychotic for schizophrenia/bipolar disorder."
+  },
+  {
+    "id": "olanzapine",
+    "name": "Olanzapine",
+    "brand_names": [
+      "Zyprexa"
+    ],
+    "drug_class": "Antipsychotic",
+    "description": "Atypical antipsychotic, metabolic side effect profile."
+  },
+  {
+    "id": "quetiapine",
+    "name": "Quetiapine",
+    "brand_names": [
+      "Seroquel"
+    ],
+    "drug_class": "Antipsychotic",
+    "description": "Atypical antipsychotic metabolized via CYP3A4."
+  },
+  {
+    "id": "haloperidol",
+    "name": "Haloperidol",
+    "brand_names": [
+      "Haldol"
+    ],
+    "drug_class": "Antipsychotic",
+    "description": "Typical antipsychotic with QT prolongation risk."
+  },
+  {
+    "id": "levothyroxine",
+    "name": "Levothyroxine",
+    "brand_names": [
+      "Synthroid"
+    ],
+    "drug_class": "Thyroid Hormone",
+    "description": "Synthetic T4 used for hypothyroidism."
+  },
+  {
+    "id": "digoxin",
+    "name": "Digoxin",
+    "brand_names": [
+      "Lanoxin"
+    ],
+    "drug_class": "Cardiac Glycoside",
+    "description": "Increases cardiac contractility; narrow therapeutic index."
+  },
+  {
+    "id": "lithium",
+    "name": "Lithium",
+    "brand_names": [
+      "Lithobid"
+    ],
+    "drug_class": "Mood Stabilizer",
+    "description": "Mood stabilizer with narrow therapeutic index, renally cleared."
+  },
+  {
+    "id": "nitroglycerin",
+    "name": "Nitroglycerin",
+    "brand_names": [
+      "Nitrostat"
+    ],
+    "drug_class": "Nitrate",
+    "description": "Vasodilator used for angina; causes profound hypotension with PDE5 inhibitors."
+  },
+  {
+    "id": "sildenafil",
+    "name": "Sildenafil",
+    "brand_names": [
+      "Viagra",
+      "Revatio"
+    ],
+    "drug_class": "PDE5 Inhibitor",
+    "description": "Phosphodiesterase-5 inhibitor for erectile dysfunction/pulmonary hypertension."
+  },
+  {
+    "id": "loratadine",
+    "name": "Loratadine",
+    "brand_names": [
+      "Claritin"
+    ],
+    "drug_class": "Antihistamine",
+    "description": "Second-generation non-sedating antihistamine."
+  },
+  {
+    "id": "cetirizine",
+    "name": "Cetirizine",
+    "brand_names": [
+      "Zyrtec"
+    ],
+    "drug_class": "Antihistamine",
+    "description": "Second-generation antihistamine, mildly sedating."
+  },
+  {
+    "id": "diphenhydramine",
+    "name": "Diphenhydramine",
+    "brand_names": [
+      "Benadryl"
+    ],
+    "drug_class": "Antihistamine",
+    "description": "First-generation sedating antihistamine."
+  },
+  {
+    "id": "prednisone",
+    "name": "Prednisone",
+    "brand_names": [
+      "Deltasone"
+    ],
+    "drug_class": "Corticosteroid",
+    "description": "Oral corticosteroid used for inflammation and immune suppression."
+  },
+  {
+    "id": "dexamethasone",
+    "name": "Dexamethasone",
+    "brand_names": [
+      "Decadron"
+    ],
+    "drug_class": "Corticosteroid",
+    "description": "Potent long-acting corticosteroid."
+  },
+  {
+    "id": "albuterol",
+    "name": "Albuterol",
+    "brand_names": [
+      "Ventolin",
+      "ProAir"
+    ],
+    "drug_class": "Bronchodilator",
+    "description": "Short-acting beta-2 agonist for bronchospasm."
+  },
+  {
+    "id": "theophylline",
+    "name": "Theophylline",
+    "brand_names": [
+      "Theo-24"
+    ],
+    "drug_class": "Bronchodilator",
+    "description": "Methylxanthine bronchodilator, narrow therapeutic index."
+  },
+  {
+    "id": "cyclobenzaprine",
+    "name": "Cyclobenzaprine",
+    "brand_names": [
+      "Flexeril"
+    ],
+    "drug_class": "Muscle Relaxant",
+    "description": "Centrally acting skeletal muscle relaxant."
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "drug_a": "warfarin",
+    "drug_b": "aspirin",
+    "severity": "major",
+    "mechanism": "Pharmacodynamic synergy",
+    "explanation": "Both drugs impair hemostasis through different pathways (clotting cascade inhibition + platelet inhibition), substantially raising bleeding risk.",
+    "recommendation": "Avoid combination unless clearly indicated; if combined, monitor INR and watch closely for bleeding signs."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "ibuprofen",
+    "severity": "major",
+    "mechanism": "Pharmacodynamic + protein-binding displacement",
+    "explanation": "NSAIDs impair platelet function and irritate the GI mucosa while also displacing warfarin from plasma proteins, increasing free drug levels.",
+    "recommendation": "Avoid chronic NSAID use with warfarin; prefer acetaminophen for pain when possible."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "fluconazole",
+    "severity": "major",
+    "mechanism": "CYP2C9 inhibition",
+    "explanation": "Fluconazole strongly inhibits CYP2C9, the primary enzyme that clears warfarin, raising warfarin plasma levels and bleeding risk.",
+    "recommendation": "Reduce warfarin dose and monitor INR closely if co-administration is necessary."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "metronidazole",
+    "severity": "major",
+    "mechanism": "CYP2C9 inhibition",
+    "explanation": "Metronidazole inhibits CYP2C9 metabolism of warfarin, significantly increasing anticoagulant effect.",
+    "recommendation": "Monitor INR closely; consider temporary warfarin dose reduction."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "carbamazepine",
+    "severity": "moderate",
+    "mechanism": "CYP induction",
+    "explanation": "Carbamazepine induces hepatic enzymes that metabolize warfarin, which can reduce anticoagulant effect.",
+    "recommendation": "Monitor INR when starting or stopping carbamazepine and adjust warfarin dose accordingly."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "phenytoin",
+    "severity": "moderate",
+    "mechanism": "Variable CYP interaction",
+    "explanation": "Phenytoin and warfarin mutually affect each other's metabolism and protein binding, producing unpredictable INR changes.",
+    "recommendation": "Monitor INR and phenytoin levels closely with any dose change."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "ciprofloxacin",
+    "severity": "moderate",
+    "mechanism": "CYP1A2/CYP2C9 inhibition",
+    "explanation": "Fluoroquinolones can inhibit warfarin metabolism and alter gut flora that synthesizes vitamin K, increasing INR.",
+    "recommendation": "Monitor INR during and after the antibiotic course."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "amoxicillin",
+    "severity": "moderate",
+    "mechanism": "Gut flora alteration",
+    "explanation": "Antibiotics can reduce vitamin K-producing gut bacteria, modestly increasing warfarin's effect.",
+    "recommendation": "Monitor INR, especially with extended antibiotic courses."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "azithromycin",
+    "severity": "moderate",
+    "mechanism": "Mild CYP interaction",
+    "explanation": "Macrolide antibiotics can modestly potentiate warfarin's anticoagulant effect.",
+    "recommendation": "Monitor INR if therapy extends beyond a few days."
+  },
+  {
+    "drug_a": "warfarin",
+    "drug_b": "doxycycline",
+    "severity": "moderate",
+    "mechanism": "Gut flora / hepatic metabolism",
+    "explanation": "Doxycycline may enhance the anticoagulant effect of warfarin through altered gut flora and protein binding.",
+    "recommendation": "Monitor INR during co-administration."
+  },
+  {
+    "drug_a": "apixaban",
+    "drug_b": "aspirin",
+    "severity": "major",
+    "mechanism": "Additive bleeding risk",
+    "explanation": "Combining an anticoagulant with an antiplatelet agent compounds bleeding risk through independent hemostatic pathways.",
+    "recommendation": "Reserve combination for specific indications (e.g. post-stent) with close bleeding monitoring."
+  },
+  {
+    "drug_a": "rivaroxaban",
+    "drug_b": "ibuprofen",
+    "severity": "major",
+    "mechanism": "Additive bleeding risk + GI irritation",
+    "explanation": "NSAIDs impair platelet function and damage GI mucosa, compounding the bleeding risk from factor Xa inhibition.",
+    "recommendation": "Avoid chronic NSAID use; consider acetaminophen for pain control instead."
+  },
+  {
+    "drug_a": "apixaban",
+    "drug_b": "fluconazole",
+    "severity": "moderate",
+    "mechanism": "CYP3A4 inhibition",
+    "explanation": "Fluconazole inhibits CYP3A4, increasing apixaban plasma concentration and bleeding risk.",
+    "recommendation": "Use with caution; monitor for bleeding signs."
+  },
+  {
+    "drug_a": "clopidogrel",
+    "drug_b": "omeprazole",
+    "severity": "major",
+    "mechanism": "CYP2C19 inhibition",
+    "explanation": "Omeprazole inhibits CYP2C19, the enzyme that activates clopidogrel's prodrug, reducing its antiplatelet effectiveness.",
+    "recommendation": "Consider pantoprazole or an H2 blocker as an alternative for acid suppression."
+  },
+  {
+    "drug_a": "clopidogrel",
+    "drug_b": "aspirin",
+    "severity": "moderate",
+    "mechanism": "Additive antiplatelet effect",
+    "explanation": "Dual antiplatelet therapy is sometimes intentional (e.g. post-stent) but increases bleeding risk versus either drug alone.",
+    "recommendation": "Use only when clinically indicated; monitor for bruising or bleeding."
+  },
+  {
+    "drug_a": "simvastatin",
+    "drug_b": "clarithromycin",
+    "severity": "major",
+    "mechanism": "CYP3A4 inhibition",
+    "explanation": "Clarithromycin strongly inhibits CYP3A4, the enzyme that clears simvastatin, raising statin levels and the risk of myopathy/rhabdomyolysis.",
+    "recommendation": "Avoid combination; suspend statin during antibiotic course or switch to a non-interacting statin."
+  },
+  {
+    "drug_a": "atorvastatin",
+    "drug_b": "clarithromycin",
+    "severity": "major",
+    "mechanism": "CYP3A4 inhibition",
+    "explanation": "Clarithromycin inhibits CYP3A4 metabolism of atorvastatin, increasing systemic exposure and myopathy risk.",
+    "recommendation": "Consider temporary statin interruption or use pravastatin/rosuvastatin instead."
+  },
+  {
+    "drug_a": "simvastatin",
+    "drug_b": "itraconazole",
+    "severity": "major",
+    "mechanism": "CYP3A4 inhibition",
+    "explanation": "Itraconazole is a potent CYP3A4 inhibitor that can markedly raise simvastatin levels.",
+    "recommendation": "Avoid combination; switch to a statin not dependent on CYP3A4 metabolism."
+  },
+  {
+    "drug_a": "atorvastatin",
+    "drug_b": "fluconazole",
+    "severity": "moderate",
+    "mechanism": "CYP3A4 inhibition",
+    "explanation": "Fluconazole moderately inhibits CYP3A4, raising atorvastatin levels and myopathy risk.",
+    "recommendation": "Monitor for muscle pain/weakness; consider dose reduction."
+  },
+  {
+    "drug_a": "rosuvastatin",
+    "drug_b": "quetiapine",
+    "severity": "minor",
+    "mechanism": "Limited metabolic overlap",
+    "explanation": "These drugs have largely independent metabolic pathways; clinically significant interaction is unlikely but additive CNS effects are possible.",
+    "recommendation": "No specific action typically required; monitor as clinically indicated."
+  },
+  {
+    "drug_a": "lisinopril",
+    "drug_b": "ibuprofen",
+    "severity": "moderate",
+    "mechanism": "Renal prostaglandin inhibition",
+    "explanation": "NSAIDs reduce renal prostaglandin synthesis, blunting the blood-pressure-lowering effect of ACE inhibitors and stressing kidney function.",
+    "recommendation": "Use the lowest effective NSAID dose for the shortest time; monitor blood pressure and renal function."
+  },
+  {
+    "drug_a": "losartan",
+    "drug_b": "ibuprofen",
+    "severity": "moderate",
+    "mechanism": "Renal prostaglandin inhibition",
+    "explanation": "NSAIDs can reduce the antihypertensive efficacy of ARBs and impair renal perfusion, especially in dehydrated or elderly patients.",
+    "recommendation": "Monitor blood pressure and kidney function; prefer acetaminophen when possible."
+  },
+  {
+    "drug_a": "lisinopril",
+    "drug_b": "spironolactone",
+    "severity": "major",
+    "mechanism": "Additive hyperkalemia",
+    "explanation": "Both drugs reduce potassium excretion, creating a significant risk of dangerous hyperkalemia, especially with renal impairment.",
+    "recommendation": "Monitor serum potassium closely; avoid in patients with reduced renal function."
+  },
+  {
+    "drug_a": "losartan",
+    "drug_b": "spironolactone",
+    "severity": "major",
+    "mechanism": "Additive hyperkalemia",
+    "explanation": "ARBs and potassium-sparing diuretics both raise serum potassium, increasing risk of cardiac arrhythmia.",
+    "recommendation": "Monitor potassium levels regularly during co-therapy."
+  },
+  {
+    "drug_a": "furosemide",
+    "drug_b": "ibuprofen",
+    "severity": "moderate",
+    "mechanism": "Reduced diuretic effect",
+    "explanation": "NSAIDs blunt the natriuretic and antihypertensive effects of loop diuretics via prostaglandin inhibition.",
+    "recommendation": "Monitor blood pressure, fluid status, and renal function."
+  },
+  {
+    "drug_a": "metoprolol",
+    "drug_b": "diltiazem",
+    "severity": "major",
+    "mechanism": "Additive cardiac conduction depression",
+    "explanation": "Combining a beta-blocker with a non-dihydropyridine calcium channel blocker can cause severe bradycardia and AV block.",
+    "recommendation": "Use cautiously with ECG monitoring; avoid in patients with existing conduction disease."
+  },
+  {
+    "drug_a": "atenolol",
+    "drug_b": "verapamil",
+    "severity": "major",
+    "mechanism": "Additive cardiac conduction depression",
+    "explanation": "Both drugs slow AV nodal conduction; together they risk profound bradycardia, hypotension, or heart block.",
+    "recommendation": "Avoid combination where possible; if necessary, monitor heart rate and ECG closely."
+  },
+  {
+    "drug_a": "propranolol",
+    "drug_b": "albuterol",
+    "severity": "major",
+    "mechanism": "Opposing pharmacologic action",
+    "explanation": "Non-selective beta-blockade can antagonize the bronchodilating effect of beta-2 agonists, risking bronchospasm.",
+    "recommendation": "Use a cardioselective beta-blocker if one is required, and monitor respiratory status."
+  },
+  {
+    "drug_a": "metoprolol",
+    "drug_b": "albuterol",
+    "severity": "moderate",
+    "mechanism": "Partial antagonism",
+    "explanation": "Beta-1 selective blockade reduces some albuterol bronchodilation effect, particularly at higher beta-blocker doses.",
+    "recommendation": "Monitor respiratory symptoms; cardioselective blockers are generally preferred over non-selective agents."
+  },
+  {
+    "drug_a": "propranolol",
+    "drug_b": "insulin",
+    "severity": "moderate",
+    "mechanism": "Masked hypoglycemia symptoms",
+    "explanation": "Beta-blockers can blunt the adrenergic warning signs of hypoglycemia (tremor, tachycardia), delaying recognition.",
+    "recommendation": "Educate patient on non-adrenergic hypoglycemia symptoms (sweating); monitor glucose closely."
+  },
+  {
+    "drug_a": "digoxin",
+    "drug_b": "furosemide",
+    "severity": "major",
+    "mechanism": "Hypokalemia-induced toxicity",
+    "explanation": "Loop diuretics can cause hypokalemia, which sensitizes the heart to digoxin's toxic effects, risking arrhythmia.",
+    "recommendation": "Monitor serum potassium and digoxin levels; supplement potassium as needed."
+  },
+  {
+    "drug_a": "digoxin",
+    "drug_b": "clarithromycin",
+    "severity": "major",
+    "mechanism": "P-glycoprotein inhibition",
+    "explanation": "Clarithromycin inhibits P-glycoprotein transport, raising digoxin plasma concentration toward toxic levels.",
+    "recommendation": "Monitor digoxin levels and watch for signs of toxicity (nausea, visual changes, arrhythmia)."
+  },
+  {
+    "drug_a": "digoxin",
+    "drug_b": "spironolactone",
+    "severity": "moderate",
+    "mechanism": "Renal clearance / assay interference",
+    "explanation": "Spironolactone can reduce digoxin renal clearance and interfere with some digoxin assays, complicating monitoring.",
+    "recommendation": "Monitor digoxin levels with awareness of possible assay interference."
+  },
+  {
+    "drug_a": "digoxin",
+    "drug_b": "verapamil",
+    "severity": "moderate",
+    "mechanism": "P-glycoprotein inhibition + additive conduction effects",
+    "explanation": "Verapamil raises digoxin levels via P-glycoprotein inhibition and adds independent AV-nodal slowing.",
+    "recommendation": "Monitor digoxin levels and heart rate; consider dose reduction."
+  },
+  {
+    "drug_a": "phenelzine",
+    "drug_b": "fluoxetine",
+    "severity": "major",
+    "mechanism": "Serotonin syndrome risk",
+    "explanation": "Combining an MAOI with an SSRI can cause life-threatening serotonin syndrome due to excessive serotonergic activity.",
+    "recommendation": "Contraindicated; allow an adequate washout period (commonly several weeks) between agents."
+  },
+  {
+    "drug_a": "phenelzine",
+    "drug_b": "tramadol",
+    "severity": "major",
+    "mechanism": "Serotonin syndrome risk",
+    "explanation": "Tramadol's serotonergic activity combined with MAOI-induced monoamine accumulation creates a high risk of serotonin syndrome.",
+    "recommendation": "Contraindicated; avoid opioids with serotonergic activity in patients on MAOIs."
+  },
+  {
+    "drug_a": "tranylcypromine",
+    "drug_b": "sertraline",
+    "severity": "major",
+    "mechanism": "Serotonin syndrome risk",
+    "explanation": "MAOIs combined with SSRIs can precipitate serotonin syndrome, a potentially fatal condition.",
+    "recommendation": "Contraindicated; ensure full MAOI washout before starting an SSRI."
+  },
+  {
+    "drug_a": "sertraline",
+    "drug_b": "tramadol",
+    "severity": "major",
+    "mechanism": "Serotonin syndrome risk",
+    "explanation": "Both drugs increase synaptic serotonin; together they meaningfully raise the risk of serotonin syndrome.",
+    "recommendation": "Use cautiously if combination is unavoidable; educate patient on serotonin syndrome symptoms."
+  },
+  {
+    "drug_a": "amitriptyline",
+    "drug_b": "tramadol",
+    "severity": "major",
+    "mechanism": "Serotonin syndrome + seizure threshold reduction",
+    "explanation": "TCAs and tramadol both affect serotonergic tone and lower seizure threshold, compounding risk.",
+    "recommendation": "Avoid combination where possible; monitor closely if necessary."
+  },
+  {
+    "drug_a": "cyclobenzaprine",
+    "drug_b": "tramadol",
+    "severity": "major",
+    "mechanism": "Serotonin syndrome risk",
+    "explanation": "Cyclobenzaprine is structurally related to TCAs and adds serotonergic burden when combined with tramadol.",
+    "recommendation": "Avoid combination; consider non-serotonergic muscle relaxant alternatives."
+  },
+  {
+    "drug_a": "citalopram",
+    "drug_b": "fluconazole",
+    "severity": "moderate",
+    "mechanism": "QT interval prolongation",
+    "explanation": "Fluconazole can increase citalopram levels and both drugs independently prolong the QT interval, raising arrhythmia risk.",
+    "recommendation": "Consider ECG monitoring, especially with other QT-prolonging risk factors."
+  },
+  {
+    "drug_a": "haloperidol",
+    "drug_b": "citalopram",
+    "severity": "moderate",
+    "mechanism": "Additive QT prolongation",
+    "explanation": "Both drugs prolong the QT interval; combined use increases risk of torsades de pointes.",
+    "recommendation": "Use the lowest effective doses and consider baseline/follow-up ECG."
+  },
+  {
+    "drug_a": "quetiapine",
+    "drug_b": "fluconazole",
+    "severity": "moderate",
+    "mechanism": "CYP3A4 inhibition",
+    "explanation": "Fluconazole inhibits CYP3A4 metabolism of quetiapine, increasing plasma levels and sedation/QT risk.",
+    "recommendation": "Consider quetiapine dose reduction during concurrent azole therapy."
+  },
+  {
+    "drug_a": "diazepam",
+    "drug_b": "alprazolam",
+    "severity": "moderate",
+    "mechanism": "Additive CNS/respiratory depression",
+    "explanation": "Using two benzodiazepines together compounds sedation without added therapeutic benefit.",
+    "recommendation": "Avoid duplicate benzodiazepine therapy; use a single agent at the lowest effective dose."
+  },
+  {
+    "drug_a": "diazepam",
+    "drug_b": "oxycodone",
+    "severity": "major",
+    "mechanism": "Additive respiratory depression",
+    "explanation": "Combining a benzodiazepine with an opioid significantly increases the risk of profound sedation and respiratory depression.",
+    "recommendation": "Avoid combination when possible; if necessary, use the lowest doses with close monitoring."
+  },
+  {
+    "drug_a": "alprazolam",
+    "drug_b": "morphine",
+    "severity": "major",
+    "mechanism": "Additive respiratory depression",
+    "explanation": "Benzodiazepine and opioid co-use is a leading cause of overdose-related respiratory failure.",
+    "recommendation": "Avoid combination; consider non-benzodiazepine anxiolytics if opioid therapy is required."
+  },
+  {
+    "drug_a": "codeine",
+    "drug_b": "diazepam",
+    "severity": "major",
+    "mechanism": "Additive CNS/respiratory depression",
+    "explanation": "Combined opioid and benzodiazepine sedation can lead to dangerous respiratory depression, particularly in older adults.",
+    "recommendation": "Use the lowest effective doses for the shortest duration; monitor closely."
+  },
+  {
+    "drug_a": "diphenhydramine",
+    "drug_b": "alprazolam",
+    "severity": "moderate",
+    "mechanism": "Additive sedation",
+    "explanation": "Both drugs depress the CNS; concurrent use increases drowsiness, dizziness, and fall risk.",
+    "recommendation": "Counsel patient on increased sedation; avoid driving/operating machinery."
+  },
+  {
+    "drug_a": "lorazepam",
+    "drug_b": "oxycodone",
+    "severity": "major",
+    "mechanism": "Additive respiratory depression",
+    "explanation": "Concurrent benzodiazepine and opioid use carries an FDA boxed-warning level risk of respiratory depression and death.",
+    "recommendation": "Reserve combination for cases with no alternative; monitor respiratory status closely."
+  },
+  {
+    "drug_a": "theophylline",
+    "drug_b": "ciprofloxacin",
+    "severity": "major",
+    "mechanism": "CYP1A2 inhibition",
+    "explanation": "Ciprofloxacin inhibits CYP1A2, the main enzyme clearing theophylline, raising levels toward toxicity (seizures, arrhythmia).",
+    "recommendation": "Avoid combination if possible; if needed, reduce theophylline dose and monitor levels."
+  },
+  {
+    "drug_a": "prednisone",
+    "drug_b": "ibuprofen",
+    "severity": "major",
+    "mechanism": "Additive GI mucosal damage",
+    "explanation": "Corticosteroids and NSAIDs both irritate the gastric lining; combined use substantially raises the risk of GI ulcers and bleeding.",
+    "recommendation": "Avoid chronic combination; use a proton pump inhibitor for GI protection if co-therapy is necessary."
+  },
+  {
+    "drug_a": "prednisone",
+    "drug_b": "aspirin",
+    "severity": "major",
+    "mechanism": "Additive GI mucosal damage",
+    "explanation": "Corticosteroids potentiate the ulcerogenic effect of aspirin, increasing bleeding risk.",
+    "recommendation": "Consider gastroprotective therapy (PPI) if combination cannot be avoided."
+  },
+  {
+    "drug_a": "glipizide",
+    "drug_b": "fluconazole",
+    "severity": "moderate",
+    "mechanism": "CYP2C9 inhibition",
+    "explanation": "Fluconazole inhibits the metabolism of sulfonylureas, increasing the risk of hypoglycemia.",
+    "recommendation": "Monitor blood glucose closely during concurrent azole therapy."
+  },
+  {
+    "drug_a": "metformin",
+    "drug_b": "furosemide",
+    "severity": "minor",
+    "mechanism": "Mild glycemic effect",
+    "explanation": "Loop diuretics can mildly raise blood glucose, slightly reducing metformin's glycemic control.",
+    "recommendation": "Monitor blood glucose periodically; clinically significant effect is uncommon."
+  },
+  {
+    "drug_a": "levothyroxine",
+    "drug_b": "omeprazole",
+    "severity": "minor",
+    "mechanism": "Reduced absorption",
+    "explanation": "Acid suppression can modestly reduce levothyroxine absorption if doses aren't separated.",
+    "recommendation": "Separate dosing by at least 4 hours and monitor thyroid function if levels seem inconsistent."
+  },
+  {
+    "drug_a": "clopidogrel",
+    "drug_b": "pantoprazole",
+    "severity": "minor",
+    "mechanism": "Lower CYP2C19 inhibition",
+    "explanation": "Pantoprazole has a weaker effect on CYP2C19 than omeprazole, so clopidogrel activation is less affected.",
+    "recommendation": "Generally considered a safer PPI choice alongside clopidogrel; monitor as clinically appropriate."
+  },
+  {
+    "drug_a": "famotidine",
+    "drug_b": "omeprazole",
+    "severity": "minor",
+    "mechanism": "Redundant acid suppression",
+    "explanation": "Combining an H2 blocker with a PPI provides largely duplicate acid suppression without added benefit.",
+    "recommendation": "Typically unnecessary to combine; consider using a single acid-suppressing agent."
+  },
+  {
+    "drug_a": "acetaminophen",
+    "drug_b": "ibuprofen",
+    "severity": "minor",
+    "mechanism": "Independent metabolic pathways",
+    "explanation": "These analgesics work through different mechanisms and are commonly used together safely for short-term pain relief.",
+    "recommendation": "Generally considered safe in combination; monitor cumulative dosing with prolonged or high-dose use."
+  },
+  {
+    "drug_a": "loratadine",
+    "drug_b": "cetirizine",
+    "severity": "minor",
+    "mechanism": "Redundant antihistamine effect",
+    "explanation": "Combining two second-generation antihistamines duplicates effect without added benefit and may mildly increase sedation.",
+    "recommendation": "Using a single antihistamine at the appropriate dose is generally preferred."
+  },
+  {
+    "drug_a": "cetirizine",
+    "drug_b": "diphenhydramine",
+    "severity": "moderate",
+    "mechanism": "Additive sedation",
+    "explanation": "Pairing a second-generation antihistamine with a first-generation one increases drowsiness and anticholinergic burden.",
+    "recommendation": "Avoid routine combination; caution with driving or operating machinery."
+  },
+  {
+    "drug_a": "sildenafil",
+    "drug_b": "nitroglycerin",
+    "severity": "major",
+    "mechanism": "Profound hypotension",
+    "explanation": "PDE5 inhibitors dramatically potentiate the vasodilatory, nitric-oxide-mediated effect of nitrates, risking severe, life-threatening hypotension.",
+    "recommendation": "Contraindicated together; do not use PDE5 inhibitors within 24-48 hours of nitrate administration."
+  },
+  {
+    "drug_a": "lithium",
+    "drug_b": "hydrochlorothiazide",
+    "severity": "major",
+    "mechanism": "Reduced renal lithium clearance",
+    "explanation": "Thiazide diuretics reduce renal lithium clearance, often raising lithium levels into the toxic range.",
+    "recommendation": "Avoid combination if possible; if necessary, monitor lithium levels closely and adjust dose."
+  },
+  {
+    "drug_a": "lithium",
+    "drug_b": "lisinopril",
+    "severity": "moderate",
+    "mechanism": "Reduced renal lithium clearance",
+    "explanation": "ACE inhibitors can reduce renal lithium excretion, raising serum lithium levels.",
+    "recommendation": "Monitor lithium levels when starting, stopping, or changing ACE inhibitor dose."
+  },
+  {
+    "drug_a": "carbamazepine",
+    "drug_b": "quetiapine",
+    "severity": "moderate",
+    "mechanism": "CYP3A4 induction",
+    "explanation": "Carbamazepine strongly induces CYP3A4, substantially lowering quetiapine plasma levels and reducing efficacy.",
+    "recommendation": "Higher quetiapine doses may be needed; monitor clinical response."
+  },
+  {
+    "drug_a": "phenytoin",
+    "drug_b": "carbamazepine",
+    "severity": "moderate",
+    "mechanism": "Mutual CYP induction/competition",
+    "explanation": "These anticonvulsants can alter each other's metabolism, producing unpredictable serum levels.",
+    "recommendation": "Monitor drug levels closely when used together."
+  },
+  {
+    "drug_a": "valproate",
+    "drug_b": "lorazepam",
+    "severity": "moderate",
+    "mechanism": "Additive CNS depression + metabolic inhibition",
+    "explanation": "Valproate can inhibit benzodiazepine clearance while both drugs add sedative burden.",
+    "recommendation": "Use the lowest effective doses; monitor sedation level."
+  },
+  {
+    "drug_a": "olanzapine",
+    "drug_b": "diazepam",
+    "severity": "moderate",
+    "mechanism": "Additive sedation/respiratory depression",
+    "explanation": "Combining an antipsychotic with sedating properties and a benzodiazepine increases CNS and respiratory depression risk.",
+    "recommendation": "Use cautiously, particularly in elderly patients; monitor respiratory status."
+  },
+  {
+    "drug_a": "risperidone",
+    "drug_b": "fluoxetine",
+    "severity": "moderate",
+    "mechanism": "CYP2D6 inhibition",
+    "explanation": "Fluoxetine inhibits CYP2D6 metabolism of risperidone, raising plasma levels and side-effect risk (extrapyramidal symptoms).",
+    "recommendation": "Consider risperidone dose reduction; monitor for increased side effects."
+  }
+]
